@@ -3,7 +3,7 @@ let sg = [];
 
 async function dynamics() {
     // console.log("hiii");
-    let a = await fetch("http://127.0.0.1:3000/songs");
+    let a = await fetch("./songs");
     let response = await a.text();
     let mt = document.createElement("div");
     mt.innerHTML = response;
@@ -43,7 +43,7 @@ async function dynamics() {
 }
 
 async function logging(folder = "aloo") {
-    let song = await fetch(`http://127.0.0.1:3000/songs/${folder}`);
+    let song = await fetch(`./songs/${folder}`);
     let response = await song.text();
     let em = document.createElement("div");
     em.innerHTML = response;
@@ -81,10 +81,10 @@ async function man() {
     return sg;
 }
 
-let current = new Audio("http://127.0.0.1:3000/songs/aloo/retro-lounge-389644.mp3");
+let current = new Audio(".songs/aloo/retro-lounge-389644.mp3");
 current.volume = 1;
 
-async function addlib(song = ["http://127.0.0.1:3000/songs/aloo/retro-lounge-389644.mp3"]) {
+async function addlib(song = ["./songs/aloo/retro-lounge-389644.mp3"]) {
     // man();
     // sg = await logging();
     // let song = await man();
