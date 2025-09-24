@@ -1,0 +1,43 @@
+.border{
+    border: 2px solid red;
+    margin: 3px;
+}
+.flex{
+    display: flex;
+}
+.justify{
+    justify-content: center;
+}
+.align{
+    align-items: center;
+}
+.bgblack{
+    background-color: black;
+    color: white;
+}
+.bggrey{
+    background-color: #121212;
+}
+.radius{
+    border-radius: 7px;
+}
+.m-2{
+    margin: 4px;
+}
+.fontp{
+    font-size: 16px;
+}
+.lmar{
+    margin-left: auto;
+}
+.wh{
+    width: 20px;
+}
+.bgnew{
+    background-color: rgb(21, 21, 21);
+    margin: 0px -10px;
+    margin-top: -10px;
+}
+.flexshrink{
+    flex-shrink: 0;
+}

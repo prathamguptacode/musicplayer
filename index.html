@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    <link rel="shortcut icon" href="spicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <div class="flex bgblack container ">
+        <div class="left">
+            <div class="home radius bggrey m-2 p-1">
+                <div class="logo invert p-1">
+                    <img src="spotifyv1.svg" alt="logo">
+                    <img src="close.svg" alt="" class="close">
+                </div>
+                <ul class="p-1">
+                    <li class="fontp"><img src="home.svg" alt="home" class="invert">Home</li>
+                    <li class="fontp"><img src="search.svg" alt="home" class="invert ">Search</li>
+                </ul>
+            </div>
+            <div class="library radius bggrey m-2 p-1  ">
+                <div class="navlib flex ">
+                    <img src="lib.svg" alt="" class="invert flexshrink ">
+                    <div class="p-1">Your library</div>
+                    <img src="search.svg" alt="" class="invert p-2 searchicon">
+                </div>
+                <ul class="dynamicsongnames">
+
+                </ul>
+                <footer>
+                    <ul>
+                        <li>legal</li>
+                        <li>content</li>
+                        <li>license</li>
+                        <li>privacy</li>
+                        <li>cookies</li>
+                        <li>support</li>
+                    </ul>
+                </footer>
+            </div>
+        </div>
+        <div class="right p-1 radius bggrey  ">
+            <nav class="p-1 bgnew radius">
+                <div class="ham">
+                    <img src="hamber.svg" alt="" class="invert">
+                </div>
+                <img src="left.svg" alt="" class="invert ">
+                <img src="right.svg" alt="" class="invert">
+                <button class="lmar kbtn">Log in</button>
+                <button class="kbtn">Sign up</button>
+            </nav>
+
+            <div class="spotifyplaylist">
+                <h1>Spotify Paylist</h1>
+
+
+
+                <div class="cardcontainer ">
+                    <!-- <div class="card radius" data-folder="focus">
+                        <div class="iplay">
+                            <img src="play.svg" alt="" class="playicon">
+                        </div>
+                        <img src="image.png" alt="" class="radius cover">
+                        <h2>Focus</h2>
+                        <div class="can ">hits to boast for minds concentration!</div>
+                    </div> -->
+
+                </div>
+            </div>
+
+            <div class="playbar radius ">
+                <div class="song-name">Alone</div>
+                <div class="songbuttons">
+                    <img id="previous" src="previous.svg" alt="" class="invert nextbtn">
+                    <div id="playbt" class="playbg">
+                        <img src="play.svg" alt="" class="playbtn">
+                    </div>
+                    <img id="next" src="next.svg" alt="" class="invert nextbtn">
+                </div>
+                <div class="seekbar ">
+                    <div class="circle"></div>
+                    <div class="whitebar"></div>
+                </div>
+                <div class="sound">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Speaker_Icon.svg" alt=""
+                        class="invert speaker">
+                    <div class="soundseek" id="soundseek">
+                        <div class="soundcircle" id="soundcircle"></div>
+                    </div>
+                </div>
+                <div class="duration">0.00/0.00</div>
+            </div>
+        </div>
+    </div>
+    <!-- <script src="script.js"></script> -->
+    <script src="tst.js"></script>
+</body>
+
+</html>
